@@ -17,4 +17,4 @@ dependencies = [
 workout = "workout_tracker.cli:main"
 
 [tool.setuptools.packages.find]
-where = ["."]
+include = ["workout_tracker*"]
